@@ -1,61 +1,58 @@
-# robotic-portfolio
 # Arduino Robotic Arm
 
-## Overview
+A four-servo robotic arm prototype developed as part of a school robotics project. The build combines a 3D-printed structure, an Arduino Nano and servo-driven joints, with computer-based controls created using HTML and JavaScript.
 
-A multi-axis robotic arm controlled using an Arduino Nano and servo motors.
-The project was developed as part of my school robotics lab work and demonstrated
-during the lab inauguration.
+The project documents the process of assembling, programming and testing a working arm prototype.
 
-## Objective
+## Project overview
 
-The objective was to build a functional robotic arm capable of controlling
-multiple joints through servo motors and demonstrating basic robotic motion.
+The arm demonstrates coordinated movement across four servo-driven joints. It was assembled and tested as a physical prototype and demonstrated during the school's robotics lab inauguration.
 
 ## Hardware
 
 - Arduino Nano
-- 4 × Servo Motors
-- Robotic arm structure
-- External power supply
-- Connecting wires
-- 3d printed parts
-## System Architecture
+- 4 servo motors
+- 3D-printed arm components
+- External servo power supply
+- Connecting wires and mechanical fasteners
 
-[Control Input]
-       ↓
-[Arduino Nano]
-       ↓
-[Servo Control]
-       ↓
-[4 Servo Motors]
-       ↓
-[Robotic Arm Movement]
+The repository does not currently specify the exact servo model or a complete wiring diagram. Confirm the actual hardware before reproducing the build.
 
-## My Contribution
+## Control flow
 
-- Assembled the robotic arm
-- Connected and configured the servo motors
-- Programmed the Arduino Nano
-- Tested individual joint movements
-- Debugged servo-control issues
-- Integrated the complete system
+~~~text
+Computer Control Interface
+          |
+          v
+   Arduino Nano
+          |
+          v
+     Servo Outputs
+          |
+          v
+  Four Arm Joints
+~~~
 
-## Challenges
-i have faced many challanges while making it, the biggest challange is to connect the servo and join all the 3d parts, as i am new it is pretty exciting and cool for me to do, after when i assembled the arm one main problem is come, the servo motor of scolder is broken and then i have to replace it
-## Testing
+The project notes describe an HTML/JavaScript interface used to control the arm from a computer. The exact communication protocol and interface source should be documented alongside the relevant code.
 
-i tested it when it is fully done and gone with many trail and errors, i have connected it to my pc and created a software with html js to control it
+## Build and testing notes
 
-## Result
+The build involved assembling the printed parts, mounting and wiring the servos, programming the Arduino Nano and testing joint movement. During assembly, a damaged servo was replaced before the final prototype was tested.
 
-The completed prototype successfully demonstrated coordinated
-movement of multiple robotic-arm joints.
+The existing repository also contains project photographs and compiled firmware artifacts. A reproducible build guide, source sketch location and wiring diagram still need to be added.
 
-## Future Improvements
+## Future improvements
 
-- Add joystick/web control
-- Add inverse kinematics
-- Add object-gripping automation
-- Add computer-vision-based control
+- Publish the complete Arduino sketch and wiring diagram.
+- Document the computer-to-Arduino communication protocol.
+- Add joint calibration and safe movement limits.
+- Add inverse kinematics for target-position control.
+- Explore camera-based object detection and pick-and-place automation.
 
+## Project distinction
+
+This repository documents the earlier Arduino Nano prototype. It is separate from the newer `Advance-Robotic-Arm` project, which is intended to add overhead-camera vision and computer-assisted pick-and-place.
+
+## License
+
+No open-source license is currently specified. All rights remain with the repository owner unless a license is added.
